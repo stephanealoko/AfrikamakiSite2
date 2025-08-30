@@ -1,35 +1,42 @@
 import { Instagram } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import gallery1 from '@assets/generated_images/Black_chef_preparing_sushi_85851bb1.png';
+import gallery2 from '@assets/generated_images/Black_chef_with_African_spices_4dcc90e0.png';
+import gallery3 from '@assets/generated_images/Black_chef_rolling_sushi_986c390f.png';
+import gallery4 from '@assets/generated_images/Black_chef_presenting_fusion_dishes_af31a2de.png';
+import gallery5 from '@assets/generated_images/Black_culinary_team_brainstorming_abb0508a.png';
+import gallery6 from '@assets/generated_images/Black_entrepreneurs_brainstorming_restaurant_074816c6.png';
+import gallery7 from '@assets/generated_images/Black_culinary_team_cooking_54a6a5f4.png';
 
 export default function GallerySection() {
   const galleryImages = [
     {
-      src: "/attached_assets/generated_images/Black_chef_preparing_sushi_85851bb1.png",
+      src: gallery1,
       alt: "Elegant sushi platter presentation"
     },
     {
-      src: "/attached_assets/generated_images/Black_chef_with_African_spices_4dcc90e0.png",
+      src: gallery2,
       alt: "Colorful fusion sushi rolls"
     },
     {
-      src: "/attached_assets/generated_images/Black_chef_rolling_sushi_986c390f.png",
+      src: gallery3,
       alt: "Modern sushi with tropical garnish"
     },
     {
-      src: "/attached_assets/generated_images/Black_chef_presenting_fusion_dishes_af31a2de.png",
+      src: gallery4,
       alt: "Artistic sushi arrangement on slate"
     },
     {
-      src: "/attached_assets/generated_images/Black_culinary_team_brainstorming_abb0508a.png",
+      src: gallery5,
       alt: "Close-up premium sushi with elegant garnish",
       className: "md:col-span-2"
     },
     {
-      src: "/attached_assets/generated_images/Black_entrepreneurs_brainstorming_restaurant_074816c6.png",
+      src: gallery6,
       alt: "Sushi chef hands preparing rolls"
     },
     {
-      src: "/attached_assets/generated_images/Black_culinary_team_cooking_54a6a5f4.png",
+      src: gallery7,
       alt: "Elegant sushi with floral presentation"
     }
   ];

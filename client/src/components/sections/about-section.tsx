@@ -1,5 +1,8 @@
 import { Star, Globe, Award } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
+import chefImage from '@assets/generated_images/Black_chef_presenting_fusion_dishes_af31a2de.png';
+import spicesImage from '@assets/generated_images/Black_chef_with_African_spices_4dcc90e0.png';
+import sushiPrepImage from '@assets/generated_images/Black_chef_rolling_sushi_986c390f.png';
 
 export default function AboutSection() {
   const values = [
@@ -45,7 +48,7 @@ export default function AboutSection() {
             <div className="space-y-6">
               <div className="relative rounded-xl overflow-hidden shadow-xl">
                 <img 
-                  src="/attached_assets/generated_images/Black_chef_presenting_fusion_dishes_af31a2de.png"
+                  src={chefImage}
                   alt="Chef preparing African-Japanese fusion cuisine"
                   className="w-full h-64 object-cover"
                   data-testid="chef-image"
@@ -55,7 +58,7 @@ export default function AboutSection() {
               <div className="grid grid-cols-2 gap-4">
                 <div className="relative rounded-lg overflow-hidden">
                   <img 
-                    src="/attached_assets/generated_images/Black_chef_with_African_spices_4dcc90e0.png"
+                    src={spicesImage}
                     alt="African spices and ingredients collection"
                     className="w-full h-32 object-cover"
                     data-testid="spices-image"
@@ -63,7 +66,7 @@ export default function AboutSection() {
                 </div>
                 <div className="relative rounded-lg overflow-hidden">
                   <img 
-                    src="/attached_assets/generated_images/Black_chef_rolling_sushi_986c390f.png"
+                    src={sushiPrepImage}
                     alt="Japanese sushi rice and nori preparation"
                     className="w-full h-32 object-cover"
                     data-testid="sushi-prep-image"
