@@ -6,17 +6,17 @@ export default function MenuHighlights() {
     {
       name: "Maki Oyasa",
       description: "Épices berbères, avocat, saumon",
-      image: "https://pixabay.com/get/g767061fafb47dfe37d673a82a5a1acb6cfbf2c1da8b9bf1869932bced1e8d8b10373251f7c45d73209e39264756dfa0cf2ec1ebce42e97950c06c3ab000b1106_1280.jpg"
+      image: "/attached_assets/generated_images/Black_chef_preparing_sushi_85851bb1.png"
     },
     {
       name: "Maki Asiasa",
       description: "Plantain grillé, poisson fumé",
-      image: "https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
+      image: "/attached_assets/generated_images/Black_chef_presenting_fusion_dishes_af31a2de.png"
     },
     {
       name: "Maki Sucré-Salé",
       description: "Mangue, crevettes, piment doux",
-      image: "https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
+      image: "/attached_assets/generated_images/Black_culinary_team_cooking_54a6a5f4.png"
     }
   ];
 

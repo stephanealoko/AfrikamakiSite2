@@ -12,7 +12,7 @@ export default function HeroSection() {
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat" 
         style={{
-          backgroundImage: "url('https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080')"
+          backgroundImage: "url('/attached_assets/generated_images/Black_chef_preparing_sushi_85851bb1.png')"
         }}
       />
       <div className="absolute inset-0 bg-black/50" />
