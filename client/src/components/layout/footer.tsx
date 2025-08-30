@@ -80,7 +80,7 @@ export default function Footer() {
                 </li>
                 <li data-testid="contact-phone">
                   <i className="fas fa-phone mr-2"></i>
-                  +33 1 23 45 67 89
+                  +33 6 52 64 00 33
                 </li>
                 <li data-testid="contact-location">
                   <i className="fas fa-map-marker-alt mr-2"></i>
