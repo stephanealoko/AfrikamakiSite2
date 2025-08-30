@@ -2,7 +2,6 @@ import { Star, Globe, Award } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import chefImage from '@assets/generated_images/Black_chef_presenting_fusion_dishes_af31a2de.png';
 import spicesImage from '@assets/generated_images/Black_chef_with_African_spices_4dcc90e0.png';
-import sushiPrepImage from '@assets/generated_images/Black_chef_rolling_sushi_986c390f.png';
 
 export default function AboutSection() {
   const values = [
@@ -66,7 +65,7 @@ export default function AboutSection() {
                 </div>
                 <div className="relative rounded-lg overflow-hidden">
                   <img 
-                    src={sushiPrepImage}
+                    src="https://pixabay.com/get/g836402a123430751e1e310baa1183376ddad21d2f62e1974e23c74986c14b44653eb76ddd8ad1852765082eb873e28856577fd300eeeb5173251136c796d97ea_1280.jpg"
                     alt="Japanese sushi rice and nori preparation"
                     className="w-full h-32 object-cover"
                     data-testid="sushi-prep-image"

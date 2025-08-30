@@ -1,42 +1,37 @@
 import { Instagram } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import gallery1 from '@assets/generated_images/Black_chef_preparing_sushi_85851bb1.png';
-import gallery2 from '@assets/generated_images/Black_chef_with_African_spices_4dcc90e0.png';
-import gallery3 from '@assets/generated_images/Black_chef_rolling_sushi_986c390f.png';
-import gallery4 from '@assets/generated_images/Black_chef_presenting_fusion_dishes_af31a2de.png';
-import gallery5 from '@assets/generated_images/Black_culinary_team_brainstorming_abb0508a.png';
-import gallery6 from '@assets/generated_images/Black_entrepreneurs_brainstorming_restaurant_074816c6.png';
-import gallery7 from '@assets/generated_images/Black_culinary_team_cooking_54a6a5f4.png';
+import chefImage from '@assets/generated_images/Black_chef_preparing_sushi_85851bb1.png';
+import teamImage from '@assets/generated_images/Black_culinary_team_brainstorming_abb0508a.png';
 
 export default function GallerySection() {
   const galleryImages = [
     {
-      src: gallery1,
+      src: "https://images.unsplash.com/photo-1611143669185-af224c5e3252?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=600",
       alt: "Elegant sushi platter presentation"
     },
     {
-      src: gallery2,
+      src: chefImage,
       alt: "Colorful fusion sushi rolls"
     },
     {
-      src: gallery3,
+      src: "https://pixabay.com/get/g6a4de1fc21defd5d0af9b363e2474dde330b4de45af31f1e0e9609279b6dd517700f53c8d115bee8331cecda510251ad59e4bbd1701d8bbda1cdd8fe90b9127f_1280.jpg",
       alt: "Modern sushi with tropical garnish"
     },
     {
-      src: gallery4,
+      src: "https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=600",
       alt: "Artistic sushi arrangement on slate"
     },
     {
-      src: gallery5,
+      src: teamImage,
       alt: "Close-up premium sushi with elegant garnish",
       className: "md:col-span-2"
     },
     {
-      src: gallery6,
+      src: "https://pixabay.com/get/ge6f7af9fecc3d34c5fbb24d918280825043339ebf9f74ccaab9807a599223198b6d7580e3037a1eaa66b5e6c577351822c3ed0206712ae2e2d7f196533dad612_1280.jpg",
       alt: "Sushi chef hands preparing rolls"
     },
     {
-      src: gallery7,
+      src: "https://images.unsplash.com/photo-1563612116625-3012372fccce?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=600",
       alt: "Elegant sushi with floral presentation"
     }
   ];
