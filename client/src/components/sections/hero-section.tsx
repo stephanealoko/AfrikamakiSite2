@@ -1,5 +1,6 @@
 import { ChevronDown, Utensils, Play } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import heroImage from '@assets/generated_images/Black_chef_preparing_sushi_85851bb1.png';
 
 export default function HeroSection() {
   const scrollToMenu = () => {
@@ -12,7 +13,7 @@ export default function HeroSection() {
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat" 
         style={{
-          backgroundImage: "url('/attached_assets/generated_images/Black_chef_preparing_sushi_85851bb1.png')"
+          backgroundImage: `url(${heroImage})`
         }}
       />
       <div className="absolute inset-0 bg-black/50" />

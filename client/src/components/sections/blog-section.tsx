@@ -1,4 +1,7 @@
 import { Calendar, ArrowRight } from 'lucide-react';
+import blogImage1 from '@assets/generated_images/Black_entrepreneurs_brainstorming_restaurant_074816c6.png';
+import blogImage2 from '@assets/generated_images/Black_chef_with_African_spices_4dcc90e0.png';
+import blogImage3 from '@assets/generated_images/Black_culinary_team_brainstorming_abb0508a.png';
 
 export default function BlogSection() {
   const blogPosts = [
@@ -6,19 +9,19 @@ export default function BlogSection() {
       title: "Festival Culinaire Afro-Asiatique",
       excerpt: "Nous participons au premier festival dédié aux fusions culinaires afro-asiatiques à Paris.",
       date: "15 Décembre 2024",
-      image: "/attached_assets/generated_images/Black_entrepreneurs_brainstorming_restaurant_074816c6.png"
+      image: blogImage1
     },
     {
       title: "Focus Ingrédient : Le Fonio",
       excerpt: "Découvrez comment nous intégrons cette céréale africaine ancestrale dans nos créations.",
       date: "10 Décembre 2024",
-      image: "/attached_assets/generated_images/Black_chef_with_African_spices_4dcc90e0.png"
+      image: blogImage2
     },
     {
       title: "Dans les Coulisses d'Afrikamaki",
       excerpt: "Rencontrez notre équipe et découvrez les secrets de notre processus créatif.",
       date: "5 Décembre 2024",
-      image: "/attached_assets/generated_images/Black_culinary_team_brainstorming_abb0508a.png"
+      image: blogImage3
     }
   ];
 

@@ -1,22 +1,25 @@
 import { BookOpen, Download } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import makiOyasaImage from '@assets/generated_images/Black_chef_preparing_sushi_85851bb1.png';
+import makiAsiasaImage from '@assets/generated_images/Black_chef_presenting_fusion_dishes_af31a2de.png';
+import makiSucreSaleImage from '@assets/generated_images/Black_culinary_team_cooking_54a6a5f4.png';
 
 export default function MenuHighlights() {
   const menuItems = [
     {
       name: "Maki Oyasa",
       description: "Épices berbères, avocat, saumon",
-      image: "/attached_assets/generated_images/Black_chef_preparing_sushi_85851bb1.png"
+      image: makiOyasaImage
     },
     {
       name: "Maki Asiasa",
       description: "Plantain grillé, poisson fumé",
-      image: "/attached_assets/generated_images/Black_chef_presenting_fusion_dishes_af31a2de.png"
+      image: makiAsiasaImage
     },
     {
       name: "Maki Sucré-Salé",
       description: "Mangue, crevettes, piment doux",
-      image: "/attached_assets/generated_images/Black_culinary_team_cooking_54a6a5f4.png"
+      image: makiSucreSaleImage
     }
   ];
 
