@@ -4,32 +4,32 @@ import { Button } from '@/components/ui/button';
 export default function GallerySection() {
   const galleryImages = [
     {
-      src: "https://images.unsplash.com/photo-1611143669185-af224c5e3252?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=600",
+      src: "/attached_assets/generated_images/Black_chef_preparing_sushi_85851bb1.png",
       alt: "Elegant sushi platter presentation"
     },
     {
-      src: "https://pixabay.com/get/gfd0a0d7ccd13a5bb3a94021c5b8888a9f0ea7002c63c1dab7a4bb781c50fe5cb6842636cd8fa19e53380d24c225e0bdd36201e03e706aebc6876b9e573df731a_1280.jpg",
+      src: "/attached_assets/generated_images/Black_chef_with_African_spices_4dcc90e0.png",
       alt: "Colorful fusion sushi rolls"
     },
     {
-      src: "https://pixabay.com/get/g6a4de1fc21defd5d0af9b363e2474dde330b4de45af31f1e0e9609279b6dd517700f53c8d115bee8331cecda510251ad59e4bbd1701d8bbda1cdd8fe90b9127f_1280.jpg",
+      src: "/attached_assets/generated_images/Black_chef_rolling_sushi_986c390f.png",
       alt: "Modern sushi with tropical garnish"
     },
     {
-      src: "https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=600",
+      src: "/attached_assets/generated_images/Black_chef_presenting_fusion_dishes_af31a2de.png",
       alt: "Artistic sushi arrangement on slate"
     },
     {
-      src: "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&h=600",
+      src: "/attached_assets/generated_images/Black_culinary_team_brainstorming_abb0508a.png",
       alt: "Close-up premium sushi with elegant garnish",
       className: "md:col-span-2"
     },
     {
-      src: "https://pixabay.com/get/ge6f7af9fecc3d34c5fbb24d918280825043339ebf9f74ccaab9807a599223198b6d7580e3037a1eaa66b5e6c577351822c3ed0206712ae2e2d7f196533dad612_1280.jpg",
+      src: "/attached_assets/generated_images/Black_entrepreneurs_brainstorming_restaurant_074816c6.png",
       alt: "Sushi chef hands preparing rolls"
     },
     {
-      src: "https://images.unsplash.com/photo-1563612116625-3012372fccce?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=600",
+      src: "/attached_assets/generated_images/Black_culinary_team_cooking_54a6a5f4.png",
       alt: "Elegant sushi with floral presentation"
     }
   ];

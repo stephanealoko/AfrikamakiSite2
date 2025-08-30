@@ -45,7 +45,7 @@ export default function AboutSection() {
             <div className="space-y-6">
               <div className="relative rounded-xl overflow-hidden shadow-xl">
                 <img 
-                  src="https://pixabay.com/get/gea19a99acaab2a3d0972f143aac51be622f8b81eee47212da717a25bdef82c32fd9aeab70d0ec293b5a2fffbeb875250ebcb87eb149650b11ae207b0ab66f6e3_1280.jpg"
+                  src="/attached_assets/generated_images/Black_chef_presenting_fusion_dishes_af31a2de.png"
                   alt="Chef preparing African-Japanese fusion cuisine"
                   className="w-full h-64 object-cover"
                   data-testid="chef-image"
@@ -55,7 +55,7 @@ export default function AboutSection() {
               <div className="grid grid-cols-2 gap-4">
                 <div className="relative rounded-lg overflow-hidden">
                   <img 
-                    src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+                    src="/attached_assets/generated_images/Black_chef_with_African_spices_4dcc90e0.png"
                     alt="African spices and ingredients collection"
                     className="w-full h-32 object-cover"
                     data-testid="spices-image"
@@ -63,7 +63,7 @@ export default function AboutSection() {
                 </div>
                 <div className="relative rounded-lg overflow-hidden">
                   <img 
-                    src="https://pixabay.com/get/g836402a123430751e1e310baa1183376ddad21d2f62e1974e23c74986c14b44653eb76ddd8ad1852765082eb873e28856577fd300eeeb5173251136c796d97ea_1280.jpg"
+                    src="/attached_assets/generated_images/Black_chef_rolling_sushi_986c390f.png"
                     alt="Japanese sushi rice and nori preparation"
                     className="w-full h-32 object-cover"
                     data-testid="sushi-prep-image"
