@@ -29,7 +29,7 @@ export default function HeroSection() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Button 
-            className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 text-lg font-semibold transition-all transform hover:scale-105 shadow-lg"
+            className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 text-lg font-semibold transition-all transform hover:scale-105 shadow-lg border-l-4 border-[hsl(50_100%_60%)]"
             onClick={scrollToMenu}
             data-testid="button-discover-menu"
           >

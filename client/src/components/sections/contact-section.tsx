@@ -59,19 +59,19 @@ export default function ContactSection() {
       icon: MapPin,
       title: "Localisation",
       detail: "Food Truck Mobile - Paris",
-      bgColor: "bg-primary"
+      bgColor: "bg-[hsl(0_85%_55%)]"
     },
     {
       icon: Mail,
       title: "Email",
       detail: "contact@afrikamaki.com",
-      bgColor: "bg-accent"
+      bgColor: "bg-[hsl(50_100%_60%)]"
     },
     {
       icon: Clock,
       title: "Horaires",
       detail: "Mar-Dim: 11h30-22h30",
-      bgColor: "bg-secondary"
+      bgColor: "bg-[hsl(120_70%_40%)]"
     }
   ];
 
