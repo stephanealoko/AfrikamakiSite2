@@ -19,7 +19,11 @@ export default function Footer() {
             <div className="md:col-span-2">
               <div className="flex items-center space-x-2 mb-6">
                 <span className="text-3xl font-display font-bold text-primary">Afrikamaki</span>
-                <Leaf className="h-6 w-6 text-accent" />
+                <div className="flex space-x-1">
+                  <div className="w-2 h-6 bg-[hsl(0_85%_55%)] rounded-full"></div>
+                  <div className="w-2 h-6 bg-[hsl(50_100%_60%)] rounded-full"></div>
+                  <div className="w-2 h-6 bg-[hsl(120_70%_40%)] rounded-full"></div>
+                </div>
               </div>
               <p className="text-background/80 mb-6 max-w-md">
                 Une fusion culinaire unique qui célèbre la rencontre entre l'Afrique et le Japon 

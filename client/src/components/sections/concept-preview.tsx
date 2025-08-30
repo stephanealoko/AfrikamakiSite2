@@ -35,8 +35,12 @@ export default function ConceptPreview() {
           <div className="grid md:grid-cols-3 gap-8">
             {features.map((feature, index) => (
               <div key={index} className="text-center group" data-testid={`feature-${index}`}>
-                <div className="w-20 h-20 bg-primary rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
-                  <feature.icon className="h-8 w-8 text-primary-foreground" />
+                <div className={`w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform ${
+                  index === 0 ? 'bg-[hsl(0_85%_55%)]' : 
+                  index === 1 ? 'bg-[hsl(50_100%_60%)]' : 
+                  'bg-[hsl(120_70%_40%)]'
+                }`}>
+                  <feature.icon className="h-8 w-8 text-white" />
                 </div>
                 <h3 className="text-2xl font-display font-semibold text-foreground mb-4">{feature.title}</h3>
                 <p className="text-muted-foreground">{feature.description}</p>

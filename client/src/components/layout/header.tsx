@@ -35,7 +35,11 @@ export default function Header() {
       <nav className="container mx-auto px-4 py-4 flex justify-between items-center">
         <Link href="/" className="flex items-center space-x-2" data-testid="logo-link">
           <span className="text-2xl font-display font-bold text-primary">Afrikamaki</span>
-          <Leaf className="h-6 w-6 text-accent" />
+          <div className="flex space-x-1">
+            <div className="w-2 h-6 bg-[hsl(0_85%_55%)] rounded-full"></div>
+            <div className="w-2 h-6 bg-[hsl(50_100%_60%)] rounded-full"></div>
+            <div className="w-2 h-6 bg-[hsl(120_70%_40%)] rounded-full"></div>
+          </div>
         </Link>
         
         <div className="hidden md:flex space-x-8">

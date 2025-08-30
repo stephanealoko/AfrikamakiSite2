@@ -68,7 +68,7 @@ export default function GallerySection() {
           
           <div className="text-center">
             <Button 
-              className="bg-foreground hover:bg-foreground/90 text-background px-8 py-4 text-lg font-semibold transition-all"
+              className="bg-[hsl(0_85%_55%)] hover:bg-[hsl(0_85%_50%)] text-white px-8 py-4 text-lg font-semibold transition-all transform hover:scale-105 border-l-4 border-[hsl(50_100%_60%)]"
               data-testid="button-instagram"
             >
               <Instagram className="mr-2 h-5 w-5" />

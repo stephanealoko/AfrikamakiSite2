@@ -18,6 +18,9 @@
   --muted-foreground: hsl(0 0% 45%);
   --accent: hsl(142 71% 45%);
   --accent-foreground: hsl(0 0% 100%);
+  --african-red: hsl(0 85% 55%);
+  --african-yellow: hsl(50 100% 60%);
+  --african-green: hsl(120 70% 40%);
   --destructive: hsl(0 84% 60%);
   --destructive-foreground: hsl(0 0% 100%);
   --border: hsl(0 0% 90%);
@@ -66,6 +69,9 @@
   --muted-foreground: hsl(0 0% 65%);
   --accent: hsl(142 71% 45%);
   --accent-foreground: hsl(0 0% 100%);
+  --african-red: hsl(0 85% 55%);
+  --african-yellow: hsl(50 100% 60%);
+  --african-green: hsl(120 70% 40%);
   --destructive: hsl(0 84% 60%);
   --destructive-foreground: hsl(0 0% 100%);
   --border: hsl(0 0% 20%);
@@ -105,6 +111,19 @@
 
 .adinkra-pattern {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cg fill='%23f59e0b' fill-opacity='0.05'%3E%3Cpath d='M20 20c0-11-9-20-20-20v20c11 0 20-9 20-20z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.african-accent {
+  border-left: 4px solid hsl(var(--african-red));
+}
+
+.african-gradient {
+  background: linear-gradient(135deg, hsl(var(--african-yellow)) 0%, hsl(var(--african-red)) 50%, hsl(var(--african-green)) 100%);
+}
+
+.african-border {
+  border: 2px solid;
+  border-image: linear-gradient(45deg, hsl(var(--african-red)), hsl(var(--african-yellow)), hsl(var(--african-green))) 1;
 }
 
 .scroll-smooth {

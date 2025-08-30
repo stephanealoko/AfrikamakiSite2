@@ -54,7 +54,7 @@ export default function MenuHighlights() {
           
           <div className="text-center">
             <Button 
-              className="bg-accent hover:bg-accent/90 text-accent-foreground px-8 py-4 text-lg font-semibold transition-all transform hover:scale-105 shadow-lg mr-4"
+              className="bg-[hsl(120_70%_40%)] hover:bg-[hsl(120_70%_35%)] text-white px-8 py-4 text-lg font-semibold transition-all transform hover:scale-105 shadow-lg mr-4"
               data-testid="button-full-menu"
             >
               <BookOpen className="mr-2 h-5 w-5" />
@@ -62,7 +62,7 @@ export default function MenuHighlights() {
             </Button>
             <Button 
               variant="outline"
-              className="border-2 border-accent text-accent hover:bg-accent hover:text-accent-foreground px-8 py-4 text-lg font-semibold transition-all"
+              className="border-2 border-[hsl(50_100%_60%)] text-[hsl(50_100%_50%)] hover:bg-[hsl(50_100%_60%)] hover:text-black px-8 py-4 text-lg font-semibold transition-all"
               data-testid="button-download-pdf"
             >
               <Download className="mr-2 h-5 w-5" />

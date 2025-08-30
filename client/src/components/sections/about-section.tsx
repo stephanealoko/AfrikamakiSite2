@@ -36,7 +36,11 @@ export default function AboutSection() {
               
               <div className="mt-8 flex flex-wrap gap-4">
                 {values.map((value, index) => (
-                  <Badge key={index} variant="secondary" className="px-4 py-2 text-sm font-medium" data-testid={`value-badge-${index}`}>
+                  <Badge key={index} variant="secondary" className={`px-4 py-2 text-sm font-medium ${
+                    index === 0 ? 'border-l-4 border-[hsl(0_85%_55%)]' :
+                    index === 1 ? 'border-l-4 border-[hsl(50_100%_60%)]' :
+                    'border-l-4 border-[hsl(120_70%_40%)]'
+                  }`} data-testid={`value-badge-${index}`}>
                     <value.icon className="mr-1 h-4 w-4" />
                     {value.label}
                   </Badge>
